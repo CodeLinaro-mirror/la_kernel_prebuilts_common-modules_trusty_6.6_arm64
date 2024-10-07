@@ -4,6 +4,7 @@
 set -e
 
 files=(
+  "system_heap.ko"
   "trusty-core.ko"
   "trusty-ipc.ko"
   "trusty-log.ko"
