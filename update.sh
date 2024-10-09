@@ -4,6 +4,7 @@
 set -e
 
 files=(
+  "ffa-module.ko"
   "system_heap.ko"
   "trusty-core.ko"
   "trusty-ipc.ko"
